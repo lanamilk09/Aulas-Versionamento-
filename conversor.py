@@ -4,6 +4,8 @@ print(" 1- Farenheit para Celsius")
 print(" 2 - Celsius para Farenheit ")
 print(" 3 - Celsius para Kelvin")
 print(" 4 - Kelvin para Celsius")
+print(" 5 - Fahrenheit para Kelvin")
+print(" 6 - Kelvin para Fahrenheit ")
 
 valor = float(input())
 
@@ -34,6 +36,18 @@ elif valor == 4:
     temperatura = float(input())
     celsius = (temperatura - 273.15)
     print(" A temparatura convertida em Celsius é: ", celsius) 
+
+elif valor == 5: 
+    print("Qual temperatura em Fahrenheit você deseja converter?")
+    temperatura = float(input())
+    kelvin = ((temperatura - 32) * 5/9 + 273.15)
+    print("A temperatura em Kelvin é: ", kelvin)
+
+elif valor == 6:
+    print("Qual temperatura em Kelvin você deseja converter? ")
+    temperatura = float(input())
+    fahrenheit = ((temperatura - 273.15) * 9/5 +32)
+    print("A temperatura em Fahrenheit é: ", fahrenheit) 
 
 else:
 
