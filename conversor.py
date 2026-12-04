@@ -6,6 +6,8 @@ print(" 3 - Celsius para Kelvin")
 print(" 4 - Kelvin para Celsius")
 print(" 5 - Fahrenheit para Kelvin")
 print(" 6 - Kelvin para Fahrenheit ")
+print(" 7 - Celsius para ROmer ")
+print(" 8 - ROmer para Calsius ")
 
 valor = float(input())
 
@@ -48,6 +50,19 @@ elif valor == 6:
     temperatura = float(input())
     fahrenheit = ((temperatura - 273.15) * 9/5 +32)
     print("A temperatura em Fahrenheit é: ", fahrenheit) 
+
+elif valor == 7: 
+    print("Qual temperatura em Celsius você deseja converter? ")
+    temperatura = float(input())
+    romer = ((temperatura  * 21/40)+ 7.5)
+    print("A temperatura em ROmer é: ", romer)
+
+elif valor == 8: 
+    print("Qual temperatura em ROmer você deseja converter? ")
+    temperatura = float(input())
+    celsius = ((temperatura - 7.5) * 40/21)
+    print("A temparatura em Celsius é: ", celsius )
+
 
 else:
 
