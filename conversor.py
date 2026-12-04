@@ -10,6 +10,8 @@ print(" 7 - Celsius para ROmer ")
 print(" 8 - ROmer para Calsius ")
 print(" 9 - Celsius para Newton")
 print(" 10 - Newton para Celsius ")
+print(" 11 - Celsius para Delisle ")
+print(" 12 - Delisle para Celsius")
 
 valor = float(input())
 
@@ -75,6 +77,18 @@ elif valor ==10:
     print("Qual temperatura em Newton você deseja converter? ")
     temperatura= float(input())
     celsius = ((temperatura * 100/33))
+    print("A temperatura em Celsius é: ", celsius )
+
+elif valor == 11: 
+    print("Qual temperatura em Celsius você deseja converter? ")
+    temperatura = float(input())
+    delisle = ((100 - temperatura) * 1.5)
+    print("A temperatura em Delisle é: ", delisle )
+
+elif valor ==12: 
+    print("Qual temperatura em Delisle você deseja converter? ")
+    temperatura= float(input())
+    celsius = (100-(temperatura * 2/3))
     print("A temperatura em Celsius é: ", celsius )
 
 
