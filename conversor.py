@@ -12,6 +12,9 @@ print(" 9 - Celsius para Newton")
 print(" 10 - Newton para Celsius ")
 print(" 11 - Celsius para Delisle ")
 print(" 12 - Delisle para Celsius")
+print(" 13 - Celsius para Reaumur ")
+print (" 14 - Reaumur para Celsius ")
+
 
 valor = float(input())
 
@@ -89,6 +92,18 @@ elif valor ==12:
     print("Qual temperatura em Delisle você deseja converter? ")
     temperatura= float(input())
     celsius = (100-(temperatura * 2/3))
+    print("A temperatura em Celsius é: ", celsius )
+
+elif valor == 13: 
+    print("Qual temperatura em Celsius você deseja converter? ")
+    temperatura = float(input())
+    reaumur = ((temperatura * 0.8))
+    print("A temperatura em Delisle é: ", reaumur  )
+
+elif valor ==14: 
+    print("Qual temperatura em Reaumur você deseja converter? ")
+    temperatura= float(input())
+    celsius = ((temperatura * 1.25))
     print("A temperatura em Celsius é: ", celsius )
 
 
