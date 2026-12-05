@@ -13,7 +13,9 @@ print(" 10 - Newton para Celsius ")
 print(" 11 - Celsius para Delisle ")
 print(" 12 - Delisle para Celsius")
 print(" 13 - Celsius para Reaumur ")
-print (" 14 - Reaumur para Celsius ")
+print(" 14 - Reaumur para Celsius ")
+print(" 15 - Celsius para Rankine")
+print(" 16 - Rankine para Celsius ")
 
 
 valor = float(input())
@@ -104,6 +106,18 @@ elif valor ==14:
     print("Qual temperatura em Reaumur você deseja converter? ")
     temperatura= float(input())
     celsius = ((temperatura * 1.25))
+    print("A temperatura em Celsius é: ", celsius )
+
+elif valor == 15: 
+    print("Qual temperatura em Celsius você deseja converter? ")
+    temperatura = float(input())
+    rankine = ((temperatura * 9/5) + 491.67)
+    print("A temperatura em Rankine é: ", rankine)
+
+elif valor ==16: 
+    print("Qual temperatura em rankine você deseja converter? ")
+    temperatura= float(input())
+    celsius = ((temperatura - 491.67) * 5/9)
     print("A temperatura em Celsius é: ", celsius )
 
 
